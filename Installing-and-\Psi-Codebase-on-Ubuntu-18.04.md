@@ -14,6 +14,9 @@
 2. Run the build script
     * `./build.sh`
 
+## Troubleshoot
+* If you get the following error:
+    * `IL/MemoryAccess.il (16, 0): error : irrecoverable synatx error`. This might be caused by the dotnet-sdk being installed after mono-devel. The problem might go away after reinstalling mono-devel.
 
 
  
